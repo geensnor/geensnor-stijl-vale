@@ -3,7 +3,7 @@
     "test": "vitest"
   },
   "devDependencies": {
-    "vitest": "^4.0.9",
+    "vitest": "^4.1.8",
     "js-yaml": "^4.1.1"
   }
 }
